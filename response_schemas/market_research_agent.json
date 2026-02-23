@@ -1,0 +1,41 @@
+{
+  "agent_name": "Market Research Agent",
+  "agent_id": "699c2abbec9e9683f67af887",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "stocks": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "ticker": { "type": "string" },
+            "company_name": { "type": "string" },
+            "current_price": { "type": "string" },
+            "daily_change": { "type": "string" },
+            "daily_change_percent": { "type": "string" },
+            "volume": { "type": "string" },
+            "fifty_two_week_high": { "type": "string" },
+            "fifty_two_week_low": { "type": "string" },
+            "trend_direction": { "type": "string" },
+            "analyst_sentiment": { "type": "string" },
+            "key_news": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "upcoming_events": { "type": "string" }
+          },
+          "required": ["ticker", "company_name", "current_price", "daily_change", "daily_change_percent", "volume", "fifty_two_week_high", "fifty_two_week_low", "trend_direction", "analyst_sentiment", "key_news", "upcoming_events"],
+          "additionalProperties": false
+        }
+      },
+      "market_overview": { "type": "string" },
+      "data_timestamp": { "type": "string" }
+    },
+    "required": ["stocks", "market_overview", "data_timestamp"],
+    "additionalProperties": false
+  }
+}

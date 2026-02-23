@@ -1,0 +1,80 @@
+{
+  "agent_name": "Stock Analysis Manager",
+  "agent_id": "699c2ae2c10386a9cdb3eb10",
+  "description": "Coordinates the daily stock analysis workflow \u2014 routes the watchlist to research, passes findings to analysis, and dispatches the final report for email delivery",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_date": "string",
+    "portfolio_summary": {
+      "overall_direction": "string",
+      "total_stocks_analyzed": "string",
+      "top_gainer": "string",
+      "top_gainer_change": "string",
+      "top_loser": "string",
+      "top_loser_change": "string",
+      "market_sentiment": "string"
+    },
+    "stock_analyses": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "daily_change_percent": "string",
+        "performance_summary": "string",
+        "trend_direction": "string",
+        "trend_analysis": "string",
+        "risk_flags": "string",
+        "actionable_insight": "string",
+        "key_news_headline": "string"
+      }
+    ],
+    "key_takeaways": [
+      "string"
+    ],
+    "risk_assessment": "string",
+    "market_outlook": "string",
+    "email_confirmation": {
+      "email_sent": "string",
+      "recipient": "string",
+      "delivery_status": "string"
+    }
+  },
+  "example_response": {
+    "report_date": "sample string",
+    "portfolio_summary": {
+      "overall_direction": "sample string",
+      "total_stocks_analyzed": "sample string",
+      "top_gainer": "sample string",
+      "top_gainer_change": "sample string",
+      "top_loser": "sample string",
+      "top_loser_change": "sample string",
+      "market_sentiment": "sample string"
+    },
+    "stock_analyses": [
+      {
+        "ticker": "sample string",
+        "company_name": "sample string",
+        "current_price": "sample string",
+        "daily_change_percent": "sample string",
+        "performance_summary": "sample string",
+        "trend_direction": "sample string",
+        "trend_analysis": "sample string",
+        "risk_flags": "sample string",
+        "actionable_insight": "sample string",
+        "key_news_headline": "sample string"
+      }
+    ],
+    "key_takeaways": [
+      "sample string"
+    ],
+    "risk_assessment": "sample string",
+    "market_outlook": "sample string",
+    "email_confirmation": {
+      "email_sent": "sample string",
+      "recipient": "sample string",
+      "delivery_status": "sample string"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Stock Watchlist Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Stock Analysis Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699c2ae2c10386a9cdb3eb10"
+    },
+    {
+      "id": "research_agent",
+      "type": "Agent",
+      "label": "Market Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c2abbec9e9683f67af887"
+    },
+    {
+      "id": "analysis_agent",
+      "type": "Agent",
+      "label": "Analysis & Report Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c2abb04d657b86b0ff0ac"
+    },
+    {
+      "id": "email_agent",
+      "type": "Agent",
+      "label": "Email Delivery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699c2aca225ba863a7b105d1"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Complete",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "research_agent" },
+    { "source": "manager_agent", "target": "analysis_agent" },
+    { "source": "manager_agent", "target": "email_agent" },
+    { "source": "email_agent", "target": "output_node" }
+  ]
+}

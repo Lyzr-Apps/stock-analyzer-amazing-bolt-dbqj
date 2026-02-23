@@ -1,0 +1,55 @@
+{
+  "agent_name": "Analysis & Report Agent",
+  "agent_id": "699c2abb04d657b86b0ff0ac",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "report_date": { "type": "string" },
+      "portfolio_summary": {
+        "type": "object",
+        "properties": {
+          "overall_direction": { "type": "string" },
+          "total_stocks_analyzed": { "type": "string" },
+          "top_gainer": { "type": "string" },
+          "top_gainer_change": { "type": "string" },
+          "top_loser": { "type": "string" },
+          "top_loser_change": { "type": "string" },
+          "market_sentiment": { "type": "string" }
+        },
+        "required": ["overall_direction", "total_stocks_analyzed", "top_gainer", "top_gainer_change", "top_loser", "top_loser_change", "market_sentiment"],
+        "additionalProperties": false
+      },
+      "stock_analyses": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "ticker": { "type": "string" },
+            "company_name": { "type": "string" },
+            "current_price": { "type": "string" },
+            "daily_change_percent": { "type": "string" },
+            "performance_summary": { "type": "string" },
+            "trend_direction": { "type": "string" },
+            "trend_analysis": { "type": "string" },
+            "risk_flags": { "type": "string" },
+            "actionable_insight": { "type": "string" },
+            "key_news_headline": { "type": "string" }
+          },
+          "required": ["ticker", "company_name", "current_price", "daily_change_percent", "performance_summary", "trend_direction", "trend_analysis", "risk_flags", "actionable_insight", "key_news_headline"],
+          "additionalProperties": false
+        }
+      },
+      "key_takeaways": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "risk_assessment": { "type": "string" },
+      "market_outlook": { "type": "string" }
+    },
+    "required": ["report_date", "portfolio_summary", "stock_analyses", "key_takeaways", "risk_assessment", "market_outlook"],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agents": {
+    "stock_analysis_manager": {
+      "agent_id": "699c2ae2c10386a9cdb3eb10",
+      "type": "manager"
+    },
+    "market_research_agent": {
+      "agent_id": "699c2abbec9e9683f67af887",
+      "type": "sub-agent"
+    },
+    "analysis_report_agent": {
+      "agent_id": "699c2abb04d657b86b0ff0ac",
+      "type": "sub-agent"
+    },
+    "email_delivery_agent": {
+      "agent_id": "699c2aca225ba863a7b105d1",
+      "type": "sub-agent"
+    }
+  },
+  "schedule": {
+    "schedule_id": "699c2ae7399dfadeac38919c",
+    "agent_id": "699c2ae2c10386a9cdb3eb10",
+    "cron_expression": "0 7 * * *",
+    "timezone": "America/New_York"
+  }
+}

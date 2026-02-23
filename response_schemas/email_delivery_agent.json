@@ -1,0 +1,19 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "699c2aca225ba863a7b105d1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "email_sent": { "type": "string" },
+      "recipient": { "type": "string" },
+      "subject": { "type": "string" },
+      "sent_timestamp": { "type": "string" },
+      "delivery_status": { "type": "string" }
+    },
+    "required": ["email_sent", "recipient", "subject", "sent_timestamp", "delivery_status"],
+    "additionalProperties": false
+  }
+}
